@@ -1,0 +1,21 @@
+id,product,category,price,stock,sku
+1,Wireless Keyboard,Electronics,49.99,120,WK-001
+2,USB-C Hub,Electronics,34.99,85,UC-002
+3,Desk Lamp,Office,24.99,200,DL-003
+4,Notebook A5,Stationery,8.99,500,NB-004
+5,Mechanical Pencil,Stationery,5.99,750,MP-005
+6,Ergonomic Chair,Furniture,299.99,15,EC-006
+7,Monitor Stand,Office,39.99,60,MS-007
+8,Cable Organiser,Office,12.99,300,CO-008
+9,HDMI Cable 2m,Electronics,9.99,400,HC-009
+10,Webcam 1080p,Electronics,79.99,45,WC-010
+11,Whiteboard Markers,Stationery,6.99,600,WM-011
+12,Standing Desk Mat,Office,29.99,80,SD-012
+13,Laptop Stand,Electronics,44.99,95,LS-013
+14,Sticky Notes Pack,Stationery,3.99,1000,SN-014
+15,Surge Protector,Electronics,22.99,150,SP-015
+16,Blue Light Glasses,Office,19.99,200,BG-016
+17,Mouse Pad XL,Electronics,14.99,320,MP-017
+18,Pen Set,Stationery,11.99,450,PS-018
+19,File Folders,Office,7.99,800,FF-019
+20,Desk Organiser,Office,18.99,110,DO-020
