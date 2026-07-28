@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
   return (
@@ -58,6 +59,26 @@ export default function Home() {
           >
             Documentation
           </a>
+        </div>
+        <div className="flex gap-4 text-base font-medium">
+          <Link
+            href="/signup"
+            className="flex h-12 items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a]"
+          >
+            Sign up
+          </Link>
+          <Link
+            href="/login"
+            className="flex h-12 items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a]"
+          >
+            Log in
+          </Link>
+          <Link
+            href="/dashboard"
+            className="flex h-12 items-center justify-center rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc]"
+          >
+            Dashboard
+          </Link>
         </div>
       </main>
     </div>
